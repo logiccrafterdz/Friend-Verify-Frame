@@ -1,0 +1,5 @@
+{
+  "name": "Friend Verify Frame",
+  "description": "A Farcaster mini-app to generate a frame that verifies a friendship. A user can generate a link to cast, and their friend can confirm the friendship, updating the frame for everyone.",
+  "requestFramePermissions": []
+}
